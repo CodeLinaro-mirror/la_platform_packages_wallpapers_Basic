@@ -118,10 +118,10 @@ void drawBackground(int width, int height) {
     bindTexture(NAMED_PFTexture, 0, NAMED_TBackground);
     color(1.0f, 1.0f, 1.0f, 1.0f);
     if (State->rotate) {
-        drawRect(0.0f, 0.0f, height*2, width, 0.0f);
+        drawRectTexCoord(0.0f, 0.0f, height*2, width, 0.0f, 0.0f, 0.0f, 0.94f, 0.78f);
     } else {
-    	drawRect(0.0f, 0.0f, width*2, height, 0.0f);
-   	}
+	drawRectTexCoord(0.0f, 0.0f, width*2, height, 0.0f, 0.0f, 0.0f, 0.94f, 0.78f);
+	}
 }
 
 
